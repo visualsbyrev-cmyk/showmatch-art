@@ -1,4 +1,5 @@
 {
+ "note": "Pictures in pros/ and teams/; \"none\": pros and teams with no picture on Liquipedia or their own accounts (checked 2026-11-26).",
  "pros": [
   "2die4.jpg",
   "2piece.jpg",
@@ -201,5 +202,44 @@
   "twisted-minds.png",
   "wildcard.png",
   "wolves-esports.png"
- ]
+ ],
+ "none": {
+  "pros": [
+   "anoriq",
+   "bora",
+   "creamz",
+   "creepy",
+   "dark",
+   "davoof",
+   "drknown",
+   "dvo",
+   "hatem",
+   "hisoka",
+   "hyderr",
+   "hyderrr",
+   "kawa",
+   "knightyuh",
+   "lev",
+   "mat",
+   "mech",
+   "mhtss",
+   "o0vvl",
+   "ops",
+   "reyyn",
+   "rustez95",
+   "s5cosmic",
+   "smashy",
+   "solar",
+   "suspect",
+   "vorce",
+   "wte-greg",
+   "xpurt",
+   "yand"
+  ],
+  "teams": [
+   "nodope",
+   "passion-fc",
+   "radosin-corp"
+  ]
+ }
 }
