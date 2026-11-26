@@ -1,270 +1,311 @@
 {
- "source": "Liquipedia",
- "note": "Fetched to this PC only; not part of Showmatch. Owned by the photographers and teams.",
+ "source": "Liquipedia (a few photos are the pro’s own X or Twitch picture)",
+ "note": "Owned by the photographers, teams and pros. Credited in Showmatch › Settings › Credits.",
  "files": {
-  "pros/crn": {
-   "file": "crn Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
-   "page": "https://liquipedia.net/commons/File:Crn_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  "pros/2die4": {
+   "file": "FIFAe World Cup 2Die4.jpg",
+   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_2Die4.jpg"
   },
-  "pros/lostt": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Lostt.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Lostt.jpg"
+  "pros/2piece": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak 2Piece.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_2Piece.jpg"
   },
-  "pros/kevinacho": {
-   "file": "Qualy AFA Esports 2025 Kevinacho.jpg",
-   "page": "https://liquipedia.net/commons/File:Qualy_AFA_Esports_2025_Kevinacho.jpg"
-  },
-  "pros/rmn": {
-   "file": "Rmnn ShindeN 2025.jpeg",
-   "page": "https://liquipedia.net/commons/File:Rmnn_ShindeN_2025.jpeg"
-  },
-  "pros/pan": {
-   "file": "pan FIFAe CC 2026 by CBF.jpg",
-   "page": "https://liquipedia.net/commons/File:Pan_FIFAe_CC_2026_by_CBF.jpg"
-  },
-  "pros/dralii": {
-   "file": "RLCS World Championship 2026 Aleks Jachimiak dralii.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2026_Aleks_Jachimiak_dralii.jpg"
-  },
-  "pros/kiileerrz": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Kiileerrz.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Kiileerrz.jpg"
-  },
-  "pros/rw9": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Rw9.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Rw9.jpg"
-  },
-  "pros/ghaazi": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Ghaazi.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Ghaazi.jpg"
-  },
-  "pros/nwpo": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Nwpo.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Nwpo.jpg"
-  },
-  "pros/trk511": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Trk511.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Trk511.jpg"
+  "pros/a7md": {
+   "file": "A7mD picture.jpeg",
+   "page": "https://liquipedia.net/commons/File:A7mD_picture.jpeg"
   },
   "pros/abdullah": {
    "file": "Abdullah Esports World Cup 2026 Rocket League.jpg",
    "page": "https://liquipedia.net/commons/File:Abdullah_Esports_World_Cup_2026_Rocket_League.jpg"
   },
-  "pros/m7md": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak M7md.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_M7md.jpg"
+  "pros/accro": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak accro.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_accro.jpg"
   },
-  "pros/trook": {
-   "file": "Trook Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
-   "page": "https://liquipedia.net/commons/File:Trook_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  "pros/acronik": {
+   "file": "RLCS Kick-Off Weekend 2026 LAN Michal Konkol AcroniK.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Kick-Off_Weekend_2026_LAN_Michal_Konkol_AcroniK.jpg"
+  },
+  "pros/ajg": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak ajg.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_ajg.jpg"
+  },
+  "pros/alphakep": {
+   "file": "WGN NA CHAMPIONSHIP ALPHAKEP.jpg",
+   "page": "https://liquipedia.net/commons/File:WGN_NA_CHAMPIONSHIP_ALPHAKEP.jpg"
+  },
+  "pros/amphis": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Amphis.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Amphis.jpg"
   },
   "pros/ams": {
    "file": "RLCS Worlds 2022 LAN João Ferreira ams.jpg",
    "page": "https://liquipedia.net/commons/File:RLCS_Worlds_2022_LAN_Jo%C3%A3o_Ferreira_ams.jpg"
   },
-  "pros/fiberr": {
-   "file": "RLCS 2026 Boston Major Fibérr Michal Konkol.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Fib%C3%A9rr_Michal_Konkol.jpg"
+  "pros/apparentlyjack": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak ApparentlyJack.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_ApparentlyJack.jpg"
   },
-  "pros/gus": {
-   "file": "RLCS 2026 Boston Major Gus Michal Konkol.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Gus_Michal_Konkol.jpg"
+  "pros/aqua": {
+   "file": "Twitch profile picture (Ahyqua)",
+   "page": "https://www.twitch.tv/Ahyqua",
+   "avatar": true
+  },
+  "pros/archie": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Archie.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Archie.jpg"
+  },
+  "pros/arju": {
+   "file": "Arju 2025.jpg",
+   "page": "https://liquipedia.net/commons/File:Arju_2025.jpg"
+  },
+  "pros/atomic": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Atomic.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Atomic.jpg"
+  },
+  "pros/atomik": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak AtomiK.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_AtomiK.jpg"
+  },
+  "pros/atow": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Atow.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Atow.jpg"
+  },
+  "pros/ayyjayy": {
+   "file": "Gamers8 2023 Rocket League João Ferreira AYYJAYY.jpg",
+   "page": "https://liquipedia.net/commons/File:Gamers8_2023_Rocket_League_Jo%C3%A3o_Ferreira_AYYJAYY.jpg"
+  },
+  "pros/aztral": {
+   "file": "FIFAe World Cup AztraL.jpg",
+   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_AztraL.jpg"
+  },
+  "pros/aztro": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Aztromick.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Aztromick.jpg"
+  },
+  "pros/b2sel": {
+   "file": "X profile picture (@iB2seL)",
+   "page": "https://x.com/iB2seL"
   },
   "pros/bananahead": {
    "file": "RLCS 2026 World Championship Aleksander Jachimiak bananahead.jpg",
    "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_bananahead.jpg"
   },
+  "pros/beastmode": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Beastmode.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Beastmode.jpg"
+  },
+  "pros/bemmz": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Bemmz.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Bemmz.jpg"
+  },
+  "pros/bibbaba": {
+   "file": "bibbaba.jpeg",
+   "page": "https://liquipedia.net/commons/File:Bibbaba.jpeg"
+  },
+  "pros/brad": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol brad.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_brad.jpg"
+  },
+  "pros/breezi": {
+   "file": "Williams Resolve - Breezi.jpg",
+   "page": "https://liquipedia.net/commons/File:Williams_Resolve_-_Breezi.jpg"
+  },
   "pros/caleb": {
    "file": "PWR Caleb.jpg",
    "page": "https://liquipedia.net/commons/File:PWR_Caleb.jpg"
-  },
-  "pros/hntr": {
-   "file": "RLCS Birmingham Major 2025 LAN Michal Konkol hntr.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_Birmingham_Major_2025_LAN_Michal_Konkol_hntr.jpg"
-  },
-  "pros/kevin": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Kevin.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Kevin.jpg"
   },
   "pros/catalysm": {
    "file": "RLCS 2026 World Championship Aleksander Jachimiak Catalysm.jpg",
    "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Catalysm.jpg"
   },
-  "pros/sphinx": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak Sphinx.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Sphinx.jpg"
+  "pros/charlieb": {
+   "file": "Twitch profile picture (CharlieB_RL)",
+   "page": "https://www.twitch.tv/CharlieB_RL",
+   "avatar": true
   },
-  "pros/kash": {
-   "file": "GRIDSERVE Resolve Kash.jpg",
-   "page": "https://liquipedia.net/commons/File:GRIDSERVE_Resolve_Kash.jpg"
+  "pros/cheese": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak CHEESE.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_CHEESE.jpg"
   },
-  "pros/maxeew": {
-   "file": "Maxeew Couch at Ascension Protocol.jpg",
-   "page": "https://liquipedia.net/commons/File:Maxeew_Couch_at_Ascension_Protocol.jpg"
+  "pros/chicago": {
+   "file": "RLCS Worlds 2024 LAN Michal Konkol Chicago.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Worlds_2024_LAN_Michal_Konkol_Chicago.jpg"
   },
-  "pros/tehqoz": {
-   "file": "RLCS 2026 World Championship Aleksander Jachimiak TehQoz.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_TehQoz.jpg"
+  "pros/chronic": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Chronic.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Chronic.jpg"
   },
-  "pros/snowyy": {
-   "file": "RLCS_2026_World_Championship_Aleksander_Jachimiak_Snowyy.jpg",
-   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Snowyy.jpg"
+  "pros/crispy": {
+   "file": "Crispy RLCS 2026 Kickoff Week End Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:Crispy_RLCS_2026_Kickoff_Week_End_Michal_Konkol.jpg"
+  },
+  "pros/crn": {
+   "file": "crn Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Crn_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/crr": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak crr.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_crr.jpg"
+  },
+  "pros/daniel": {
+   "file": "Daniel Esports World Cup 2026 Rocket League Media Day.jpg",
+   "page": "https://liquipedia.net/commons/File:Daniel_Esports_World_Cup_2026_Rocket_League_Media_Day.jpg"
+  },
+  "pros/dapz": {
+   "file": "Twitch profile picture (@DapzRL)",
+   "page": "https://www.twitch.tv/DapzRL"
+  },
+  "pros/dayyshift": {
+   "file": "Twitch profile picture (dayyshift)",
+   "page": "https://www.twitch.tv/dayyshift",
+   "avatar": true
+  },
+  "pros/declan": {
+   "file": "Twitch profile picture (@itsdecllan)",
+   "page": "https://www.twitch.tv/itsdecllan"
+  },
+  "pros/diaz": {
+   "file": "Diaz Esports World Cup 2026 Rocket League.jpg",
+   "page": "https://liquipedia.net/commons/File:Diaz_Esports_World_Cup_2026_Rocket_League.jpg"
+  },
+  "pros/dorito": {
+   "file": "RLCS Copenhagen Major 2024 LAN Michal Konkol DORITO.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Copenhagen_Major_2024_LAN_Michal_Konkol_DORITO.jpg"
+  },
+  "pros/dralii": {
+   "file": "RLCS World Championship 2026 Aleks Jachimiak dralii.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2026_Aleks_Jachimiak_dralii.jpg"
+  },
+  "pros/drufinho": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak DRUFINHO.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_DRUFINHO.jpg"
+  },
+  "pros/eekso": {
+   "file": "RLCS 2026 Boston Major Eekso Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Eekso_Michal_Konkol.jpg"
+  },
+  "pros/ejby": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak ejby.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_ejby.jpg"
+  },
+  "pros/emilvald": {
+   "file": "EmiVald 2022 Breidablik.png",
+   "page": "https://liquipedia.net/commons/File:EmiVald_2022_Breidablik.png"
+  },
+  "pros/evoh": {
+   "file": "Evoh Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Evoh_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/exotiik": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak ExoTiiK.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_ExoTiiK.jpg"
+  },
+  "pros/fairypeak": {
+   "file": "RLCS Worlds 2024 LAN Rachel Mathews Fairy Peak!.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Worlds_2024_LAN_Rachel_Mathews_Fairy_Peak!.jpg"
+  },
+  "pros/fever": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Fever.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Fever.jpg"
+  },
+  "pros/fiberr": {
+   "file": "RLCS 2026 Boston Major Fibérr Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Fib%C3%A9rr_Michal_Konkol.jpg"
+  },
+  "pros/firstkiller": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Firstkiller.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Firstkiller.jpg"
+  },
+  "pros/flitz": {
+   "file": "Gamers8 2023 Rocket League João Ferreira Flitz.jpg",
+   "page": "https://liquipedia.net/commons/File:Gamers8_2023_Rocket_League_Jo%C3%A3o_Ferreira_Flitz.jpg"
+  },
+  "pros/forky": {
+   "file": "PWR_Forky.png",
+   "page": "https://liquipedia.net/commons/File:PWR_Forky.png"
+  },
+  "pros/frosty": {
+   "file": "Frosty RLCS 2026 Kickoff Week End Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:Frosty_RLCS_2026_Kickoff_Week_End_Michal_Konkol.jpg"
+  },
+  "pros/furlashh": {
+   "file": "X profile picture (@furlashh)",
+   "page": "https://x.com/furlashh"
+  },
+  "pros/garrettg": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak GarrettG.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_GarrettG.jpg"
+  },
+  "pros/gawfs": {
+   "file": "Gawfs Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Gawfs_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/ghaazi": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Ghaazi.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Ghaazi.jpg"
+  },
+  "pros/gramma": {
+   "file": "Twitch profile picture (gramma_rl)",
+   "page": "https://www.twitch.tv/gramma_rl",
+   "avatar": true
+  },
+  "pros/growlii": {
+   "file": "X profile picture (@Gr0wlii)",
+   "page": "https://x.com/Gr0wlii"
+  },
+  "pros/guh": {
+   "file": "X profile picture (@akaguhh)",
+   "page": "https://x.com/akaguhh",
+   "avatar": true
   },
   "pros/gunz": {
    "file": "Gunz Esports World Cup 2026 Rocket League.jpg",
    "page": "https://liquipedia.net/commons/File:Gunz_Esports_World_Cup_2026_Rocket_League.jpg"
   },
-  "pros/2die4": {
-   "file": "FIFAe World Cup 2Die4.jpg",
-   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_2Die4.jpg"
+  "pros/gus": {
+   "file": "RLCS 2026 Boston Major Gus Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Gus_Michal_Konkol.jpg"
   },
-  "pros/luiisp": {
-   "file": "GRIDSERVE Resolve LuiisP.jpg",
-   "page": "https://liquipedia.net/commons/File:GRIDSERVE_Resolve_LuiisP.jpg"
+  "pros/hntr": {
+   "file": "RLCS Birmingham Major 2025 LAN Michal Konkol hntr.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Birmingham_Major_2025_LAN_Michal_Konkol_hntr.jpg"
   },
-  "pros/sweaty": {
-   "file": "FIFAe World Cup Sweaty.jpg",
-   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_Sweaty.jpg"
+  "pros/joreuz": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Joreuz.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Joreuz.jpg"
   },
-  "pros/meshinn": {
-   "file": "Meshinn 20241121.jpg",
-   "page": "https://liquipedia.net/commons/File:Meshinn_20241121.jpg"
+  "pros/joyo": {
+   "file": "RLCS 2026 Boston Major Joyo Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_Boston_Major_Joyo_Michal_Konkol.jpg"
   },
-  "teams/karmine-corp": {
-   "file": "Karmine Corp full allmode.png",
-   "page": "https://liquipedia.net/commons/File:Karmine_Corp_full_allmode.png"
+  "pros/jstn": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Jstn.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Jstn.jpg"
   },
-  "teams/team-vitality": {
-   "file": "Team Vitality 2026 full allmode.png",
-   "page": "https://liquipedia.net/commons/File:Team_Vitality_2026_full_darkmode.png"
+  "pros/juicy": {
+   "file": "JuicyKeukenkampioen.jpg",
+   "page": "https://liquipedia.net/commons/File:JuicyKeukenkampioen.jpg"
   },
-  "teams/ninjas-in-pyjamas": {
-   "file": "Ninjas in Pyjamas 2021 full allmode.png",
-   "page": "https://liquipedia.net/commons/File:Ninjas_in_Pyjamas_2021_full_allmode.png"
+  "pros/kash": {
+   "file": "GRIDSERVE Resolve Kash.jpg",
+   "page": "https://liquipedia.net/commons/File:GRIDSERVE_Resolve_Kash.jpg"
   },
-  "teams/geekay-esports": {
-   "file": "Geekay Esports 2024 allmode.png",
-   "page": "https://liquipedia.net/commons/File:Geekay_Esports_2024_allmode.png"
+  "pros/kaydop": {
+   "file": "RLCS S8 LAN Zeebo Kaydop.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_S8_LAN_Zeebo_Kaydop.jpg"
   },
-  "teams/team-heretics": {
-   "file": "Team Heretics 2022 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Team_Heretics_2022_full_darkmode.png"
+  "pros/kevin": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Kevin.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Kevin.jpg"
   },
-  "teams/big": {
-   "file": "BIG 2020 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:BIG_2020_full_darkmode.png"
+  "pros/kevinacho": {
+   "file": "Qualy AFA Esports 2025 Kevinacho.jpg",
+   "page": "https://liquipedia.net/commons/File:Qualy_AFA_Esports_2025_Kevinacho.jpg"
   },
-  "teams/all-gamers-global": {
-   "file": "All Gamers Global full allmode.png",
-   "page": "https://liquipedia.net/commons/File:All_Gamers_Global_full_allmode.png"
-  },
-  "teams/novo-esports": {
-   "file": "NOVO Esports 2024 full allmode.png",
-   "page": "https://liquipedia.net/commons/File:NOVO_Esports_2024_full_allmode.png"
-  },
-  "teams/shopify-rebellion": {
-   "file": "Shopify Rebellion text 2023 darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Shopify_Rebellion_text_2023_darkmode.png"
-  },
-  "teams/spacestation-gaming": {
-   "file": "Spacestation Gaming 2023 full allmode.png",
-   "page": "https://liquipedia.net/commons/File:Spacestation_Gaming_2023_full_allmode.png"
-  },
-  "teams/fut-esports": {
-   "file": "Futbolist 2021 darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Futbolist_2021_darkmode.png"
-  },
-  "teams/gen-g-mobil1-racing": {
-   "file": "Gen.G Mobil1 Racing 2023 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Gen.G_Mobil1_Racing_2023_full_darkmode.png"
-  },
-  "teams/next2nu-esports": {
-   "file": "Next2Nu Esports 2026 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Next2Nu_Esports_2026_full_darkmode.png"
-  },
-  "teams/mibr": {
-   "file": "MIBR 2018 darkmode.png",
-   "page": "https://liquipedia.net/commons/File:MIBR_2018_darkmode.png"
-  },
-  "teams/furia": {
-   "file": "FURIA Esports full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:FURIA_Esports_full_darkmode.png"
-  },
-  "teams/faze-clan": {
-   "file": "FaZe Esports 2026 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:FaZe_Esports_2026_full_darkmode.png"
-  },
-  "teams/true-neutral": {
-   "file": "True Neutral 2020 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:True_Neutral_2020_full_darkmode.png"
-  },
-  "teams/bs-competition": {
-   "file": "BS+COMPETITION full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:BS%2BCOMPETITION_full_darkmode.png"
-  },
-  "teams/team-falcons": {
-   "file": "Team Falcons 2022 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Team_Falcons_2022_full_darkmode.png"
-  },
-  "teams/twisted-minds": {
-   "file": "Twisted Minds 2023 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Twisted_Minds_2023_full_darkmode.png"
-  },
-  "teams/espada": {
-   "file": "ESPADA darkmode.png",
-   "page": "https://liquipedia.net/commons/File:ESPADA_darkmode.png"
-  },
-  "teams/pwr": {
-   "file": "PWR full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:PWR_full_darkmode.png"
-  },
-  "teams/wildcard": {
-   "file": "Wildcard 2024 full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Wildcard_2024_full_darkmode.png"
-  },
-  "teams/wolves-esports": {
-   "file": "Wolves Esports full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Wolves_Esports_full_darkmode.png"
-  },
-  "teams/kinotrope-gaming": {
-   "file": "KINOTROPE gaming full darkmode.png",
-   "page": "https://liquipedia.net/commons/File:KINOTROPE_gaming_full_darkmode.png"
-  },
-  "teams/pioneers": {
-   "file": "Kansas City Pioneers 2021 darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Kansas_City_Pioneers_2021_darkmode.png"
-  },
-  "teams/gentle-mates": {
-   "file": "Gentle Mates 2024 darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Gentle_Mates_2024_darkmode.png"
-  },
-  "teams/nrg": {
-   "file": "NRG 2024 allmode.png",
-   "page": "https://liquipedia.net/commons/File:NRG_2024_allmode.png"
-  },
-  "teams/m80": {
-   "file": "M80 2023 allmode.png",
-   "page": "https://liquipedia.net/commons/File:M80_2023_allmode.png"
-  },
-  "teams/5head": {
-   "file": "5Head darkmode.png",
-   "page": "https://liquipedia.net/commons/File:5Head_darkmode.png"
-  },
-  "teams/3cats": {
-   "file": "3CATS allmode.png",
-   "page": "https://liquipedia.net/commons/File:3CATS_allmode.png"
-  },
-  "teams/five-fears": {
-   "file": "Five Fears darkmode.png",
-   "page": "https://liquipedia.net/commons/File:Five_Fears_darkmode.png"
-  },
-  "teams/synthesis": {
-   "file": "Synthesis allmode.png",
-   "page": "https://liquipedia.net/commons/File:Synthesis_allmode.png"
-  },
-  "pros/b2sel": {
-   "file": "X profile picture (@iB2seL)",
-   "page": "https://x.com/iB2seL"
+  "pros/kiileerrz": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Kiileerrz.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Kiileerrz.jpg"
   },
   "pros/klaus": {
    "file": "X profile picture (@klausrl1)",
@@ -274,73 +315,498 @@
    "file": "X profile picture (@knsmoonster)",
    "page": "https://x.com/knsmoonster"
   },
+  "pros/kofyr": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak kofyr.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_kofyr.jpg"
+  },
+  "pros/kronovi": {
+   "file": "DHMONTREAL_2019_RL_KRONOVI.jpg",
+   "page": "https://liquipedia.net/commons/File:DHMONTREAL_2019_RL_KRONOVI.jpg"
+  },
+  "pros/kv1": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak kv1.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_kv1.jpg"
+  },
+  "pros/lct": {
+   "file": "RLCS Copenhagen Major 2024 LAN Adela Sznajder LCT 2.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Copenhagen_Major_2024_LAN_Adela_Sznajder_LCT_2.jpg"
+  },
   "pros/leodkn": {
    "file": "X profile picture (@Leodkn1)",
    "page": "https://x.com/Leodkn1"
   },
-  "pros/nai": {
-   "file": "X profile picture (@nai_boop)",
-   "page": "https://x.com/nai_boop"
-  },
-  "pros/osaft": {
-   "file": "X profile picture (@osaftrl)",
-   "page": "https://x.com/osaftrl"
-  },
-  "pros/plexi": {
-   "file": "X profile picture (@plexiirl)",
-   "page": "https://x.com/plexiirl"
-  },
-  "pros/pndh": {
-   "file": "X profile picture (@PNDHrl)",
-   "page": "https://x.com/PNDHrl"
-  },
-  "pros/furlashh": {
-   "file": "X profile picture (@furlashh)",
-   "page": "https://x.com/furlashh"
-  },
-  "pros/growlii": {
-   "file": "X profile picture (@Gr0wlii)",
-   "page": "https://x.com/Gr0wlii"
+  "pros/leoro": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Leoro.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Leoro.jpg"
   },
   "pros/life": {
    "file": "X profile picture (@lifeRL6)",
    "page": "https://x.com/lifeRL6"
   },
-  "pros/nadr": {
-   "file": "X profile picture (@NadrRL_)",
-   "page": "https://x.com/NadrRL_"
+  "pros/lj": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Lj.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Lj.jpg"
   },
-  "pros/night": {
-   "file": "X profile picture (@Night_EP)",
-   "page": "https://x.com/Night_EP"
+  "pros/lostt": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Lostt.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Lostt.jpg"
   },
-  "pros/nush": {
-   "file": "X profile picture (@iiNushRL)",
-   "page": "https://x.com/iiNushRL"
+  "pros/luiisp": {
+   "file": "GRIDSERVE Resolve LuiisP.jpg",
+   "page": "https://liquipedia.net/commons/File:GRIDSERVE_Resolve_LuiisP.jpg"
   },
-  "pros/prozy": {
-   "file": "X profile picture (@ProzyRl)",
-   "page": "https://x.com/ProzyRl"
+  "pros/m0nkey-m00n": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak M0nkey M00n.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_M0nkey_M00n.jpg"
   },
-  "pros/dapz": {
-   "file": "Twitch profile picture (@DapzRL)",
-   "page": "https://www.twitch.tv/DapzRL"
+  "pros/m7md": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak M7md.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_M7md.jpg"
   },
-  "pros/declan": {
-   "file": "Twitch profile picture (@itsdecllan)",
-   "page": "https://www.twitch.tv/itsdecllan"
+  "pros/majicbear": {
+   "file": "MaJicBear RLCS 2026 Kickoff Week End Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:MaJicBear_RLCS_2026_Kickoff_Week_End_Michal_Konkol.jpg"
+  },
+  "pros/mawkzy": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Mawkzy.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Mawkzy.jpg"
+  },
+  "pros/maxeew": {
+   "file": "Maxeew Couch at Ascension Protocol.jpg",
+   "page": "https://liquipedia.net/commons/File:Maxeew_Couch_at_Ascension_Protocol.jpg"
+  },
+  "pros/mayko": {
+   "file": "X profile picture (@MayKooRL)",
+   "page": "https://x.com/MayKooRL",
+   "avatar": true
+  },
+  "pros/meshinn": {
+   "file": "Meshinn 20241121.jpg",
+   "page": "https://liquipedia.net/commons/File:Meshinn_20241121.jpg"
+  },
+  "pros/mesho": {
+   "file": "Twitch profile picture (rlmesho)",
+   "page": "https://www.twitch.tv/rlmesho",
+   "avatar": true
   },
   "pros/motion": {
    "file": "Twitch profile picture (@motionrl__)",
    "page": "https://www.twitch.tv/motionrl__"
   },
+  "pros/motta": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Motta.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Motta.jpg"
+  },
+  "pros/mozzarella": {
+   "file": "Urban Series 6 - Mozzarella.jpg",
+   "page": "https://liquipedia.net/commons/File:Urban_Series_6_-_Mozzarella.jpg"
+  },
+  "pros/mtzr": {
+   "file": "MtzR_Rising_League_2024.jpg",
+   "page": "https://liquipedia.net/commons/File:MtzR_Rising_League_2024.jpg"
+  },
+  "pros/nadr": {
+   "file": "X profile picture (@NadrRL_)",
+   "page": "https://x.com/NadrRL_"
+  },
+  "pros/nai": {
+   "file": "X profile picture (@nai_boop)",
+   "page": "https://x.com/nai_boop"
+  },
+  "pros/nass": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Nass.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Nass.jpg"
+  },
+  "pros/nico": {
+   "file": "RLCS Kick-Off Weekend 2026 LAN Michal Konkol Nico.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Kick-Off_Weekend_2026_LAN_Michal_Konkol_Nico.jpg"
+  },
+  "pros/night": {
+   "file": "X profile picture (@Night_EP)",
+   "page": "https://x.com/Night_EP"
+  },
+  "pros/noahsaki": {
+   "file": "GRIDSERVE Resolve Noahsaki.jpg",
+   "page": "https://liquipedia.net/commons/File:GRIDSERVE_Resolve_Noahsaki.jpg"
+  },
+  "pros/noly": {
+   "file": "RLCS Worlds 2024 LAN Michal Konkol noly.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Worlds_2024_LAN_Michal_Konkol_noly.jpg"
+  },
+  "pros/nush": {
+   "file": "X profile picture (@iiNushRL)",
+   "page": "https://x.com/iiNushRL"
+  },
+  "pros/nwpo": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Nwpo.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Nwpo.jpg"
+  },
+  "pros/oaly": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak oaly.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_oaly.jpg"
+  },
+  "pros/oath": {
+   "file": "X profile picture (@oathler)",
+   "page": "https://x.com/oathler",
+   "avatar": true
+  },
+  "pros/osaft": {
+   "file": "X profile picture (@osaftrl)",
+   "page": "https://x.com/osaftrl"
+  },
+  "pros/oski": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Oski.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Oski.jpg"
+  },
+  "pros/pan": {
+   "file": "pan FIFAe CC 2026 by CBF.jpg",
+   "page": "https://liquipedia.net/commons/File:Pan_FIFAe_CC_2026_by_CBF.jpg"
+  },
+  "pros/percy": {
+   "file": "XSET percy.JPG",
+   "page": "https://liquipedia.net/commons/File:XSET_percy.JPG"
+  },
+  "pros/plexi": {
+   "file": "X profile picture (@plexiirl)",
+   "page": "https://x.com/plexiirl"
+  },
+  "pros/pluvo": {
+   "file": "Pluvo British Esports.jpg",
+   "page": "https://liquipedia.net/commons/File:Pluvo_British_Esports.jpg"
+  },
+  "pros/pndh": {
+   "file": "X profile picture (@PNDHrl)",
+   "page": "https://x.com/PNDHrl"
+  },
+  "pros/prozy": {
+   "file": "X profile picture (@ProzyRl)",
+   "page": "https://x.com/ProzyRl"
+  },
+  "pros/radosin": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Radosin.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Radosin.jpg"
+  },
+  "pros/rebmob": {
+   "file": "Twitch profile picture (rebmob_rl)",
+   "page": "https://www.twitch.tv/rebmob_rl",
+   "avatar": true
+  },
+  "pros/rehzzy": {
+   "file": "Rehzzy Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Rehzzy_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/relatingwave": {
+   "file": "RLCS Fall Major 2022-23 LAN Helena Kristiansson RelatingWave.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Fall_Major_2022-23_LAN_Helena_Kristiansson_RelatingWave.jpg"
+  },
+  "pros/retals": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Retals.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Retals.jpg"
+  },
+  "pros/reveal": {
+   "file": "RLCS 2026 Michał Konkol Paris Major reveal.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_Micha%C5%82_Konkol_Paris_Major_reveal.jpg"
+  },
+  "pros/reysbull": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Reysbull.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Reysbull.jpg"
+  },
+  "pros/rezears": {
+   "file": "RLCS Birmingham Major 2025 LAN Michal Konkol Rezears.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_Birmingham_Major_2025_LAN_Michal_Konkol_Rezears.jpg"
+  },
+  "pros/rise": {
+   "file": "Rise RLCS 2026 Kickoff Week End Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:Rise_RLCS_2026_Kickoff_Week_End_Michal_Konkol.jpg"
+  },
   "pros/risk": {
    "file": "Twitch profile picture (@riskrl_)",
    "page": "https://www.twitch.tv/riskrl_"
   },
+  "pros/rmn": {
+   "file": "Rmnn ShindeN 2025.jpeg",
+   "page": "https://liquipedia.net/commons/File:Rmnn_ShindeN_2025.jpeg"
+  },
+  "pros/rw9": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Rw9.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Rw9.jpg"
+  },
+  "pros/rxii": {
+   "file": "RLCS World Championship 2025 LAN Stephanie Lindgren Rxii.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Stephanie_Lindgren_Rxii.jpg"
+  },
+  "pros/rysfox": {
+   "file": "Rysfox Urban Series 8 2025.jpg",
+   "page": "https://liquipedia.net/commons/File:Rysfox_Urban_Series_8_2025.jpg"
+  },
+  "pros/sad": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak sad.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_sad.jpg"
+  },
+  "pros/seikoo": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Seikoo.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Seikoo.jpg"
+  },
+  "pros/simas": {
+   "file": "Simas RLCS 2026 Kickoff Week End Michal Konkol.jpg",
+   "page": "https://liquipedia.net/commons/File:Simas_RLCS_2026_Kickoff_Week_End_Michal_Konkol.jpg"
+  },
+  "pros/snowyy": {
+   "file": "RLCS_2026_World_Championship_Aleksander_Jachimiak_Snowyy.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Snowyy.jpg"
+  },
+  "pros/sosa": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol sosa 2.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_sosa_2.jpg"
+  },
+  "pros/speed": {
+   "file": "DHMONTREAL_2019_RL_SPEED.jpg",
+   "page": "https://liquipedia.net/commons/File:DHMONTREAL_2019_RL_SPEED.jpg"
+  },
+  "pros/sphinx": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Sphinx.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Sphinx.jpg"
+  },
+  "pros/squishy": {
+   "file": "SquishyMuffinz Cloud9.jpg",
+   "page": "https://liquipedia.net/commons/File:SquishyMuffinz_Cloud9.jpg"
+  },
+  "pros/stizzy": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Stizzy.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Stizzy.jpg"
+  },
+  "pros/sweaty": {
+   "file": "FIFAe World Cup Sweaty.jpg",
+   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_Sweaty.jpg"
+  },
+  "pros/swiftt": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak swiftt.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_swiftt.jpg"
+  },
+  "pros/tawk": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Tawk.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Tawk.jpg"
+  },
+  "pros/tehqoz": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak TehQoz.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_TehQoz.jpg"
+  },
+  "pros/tempoh": {
+   "file": "Tempoh Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Tempoh_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/toastie": {
+   "file": "Twitch profile picture (toastieRL)",
+   "page": "https://www.twitch.tv/toastieRL",
+   "avatar": true
+  },
+  "pros/torres8232": {
+   "file": "RLCS World Championship 2025 LAN Michal Konkol Torres8232.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_World_Championship_2025_LAN_Michal_Konkol_Torres8232.jpg"
+  },
+  "pros/torsos": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Torsos.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Torsos.jpg"
+  },
+  "pros/tox": {
+   "file": "Tox Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Tox_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/toxiic": {
+   "file": "FIFAe World Cup Toxiic 2.jpg",
+   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_Toxiic_2.jpg"
+  },
+  "pros/trk511": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Trk511.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Trk511.jpg"
+  },
+  "pros/trook": {
+   "file": "Trook Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Trook_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/vadyy": {
+   "file": "FIFAe World Cup vadyy..jpg",
+   "page": "https://liquipedia.net/commons/File:FIFAe_World_Cup_vadyy..jpg"
+  },
   "pros/valid": {
    "file": "Twitch profile picture (@validrl_)",
    "page": "https://www.twitch.tv/validrl_"
+  },
+  "pros/vatira": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Vatira.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Vatira.jpg"
+  },
+  "pros/wahvey": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Wahvey.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Wahvey.jpg"
+  },
+  "pros/yanxnz": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak yANXNZ.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_yANXNZ.jpg"
+  },
+  "pros/yujin": {
+   "file": "Yujin Esports World Cup 2026 Rocket League Last Chance Qualifier.jpg",
+   "page": "https://liquipedia.net/commons/File:Yujin_Esports_World_Cup_2026_Rocket_League_Last_Chance_Qualifier.jpg"
+  },
+  "pros/zach": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak Zach.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_Zach.jpg"
+  },
+  "pros/zen": {
+   "file": "RLCS 2026 World Championship Aleksander Jachimiak zen.jpg",
+   "page": "https://liquipedia.net/commons/File:RLCS_2026_World_Championship_Aleksander_Jachimiak_zen.jpg"
+  },
+  "teams/3cats": {
+   "file": "3CATS allmode.png",
+   "page": "https://liquipedia.net/commons/File:3CATS_allmode.png"
+  },
+  "teams/5head": {
+   "file": "5Head darkmode.png",
+   "page": "https://liquipedia.net/commons/File:5Head_darkmode.png"
+  },
+  "teams/all-gamers-global": {
+   "file": "All Gamers Global full allmode.png",
+   "page": "https://liquipedia.net/commons/File:All_Gamers_Global_full_allmode.png"
+  },
+  "teams/big": {
+   "file": "BIG 2020 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:BIG_2020_full_darkmode.png"
+  },
+  "teams/bs-competition": {
+   "file": "BS+COMPETITION full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:BS%2BCOMPETITION_full_darkmode.png"
+  },
+  "teams/espada": {
+   "file": "ESPADA darkmode.png",
+   "page": "https://liquipedia.net/commons/File:ESPADA_darkmode.png"
+  },
+  "teams/faze-clan": {
+   "file": "FaZe Esports 2026 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:FaZe_Esports_2026_full_darkmode.png"
+  },
+  "teams/five-fears": {
+   "file": "Five Fears darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Five_Fears_darkmode.png"
+  },
+  "teams/furia": {
+   "file": "FURIA Esports full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:FURIA_Esports_full_darkmode.png"
+  },
+  "teams/fut-esports": {
+   "file": "Futbolist 2021 darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Futbolist_2021_darkmode.png"
+  },
+  "teams/geekay-esports": {
+   "file": "Geekay Esports 2024 allmode.png",
+   "page": "https://liquipedia.net/commons/File:Geekay_Esports_2024_allmode.png"
+  },
+  "teams/gen-g-mobil1-racing": {
+   "file": "Gen.G Mobil1 Racing 2023 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Gen.G_Mobil1_Racing_2023_full_darkmode.png"
+  },
+  "teams/gentle-mates": {
+   "file": "Gentle Mates 2024 darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Gentle_Mates_2024_darkmode.png"
+  },
+  "teams/ikkaku": {
+   "file": "Logo on the Ikkaku page",
+   "page": "https://liquipedia.net/rocketleague/Ikkaku"
+  },
+  "teams/karmine-corp": {
+   "file": "Karmine Corp full allmode.png",
+   "page": "https://liquipedia.net/commons/File:Karmine_Corp_full_allmode.png"
+  },
+  "teams/kinotrope-gaming": {
+   "file": "KINOTROPE gaming full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:KINOTROPE_gaming_full_darkmode.png"
+  },
+  "teams/m80": {
+   "file": "M80 2023 allmode.png",
+   "page": "https://liquipedia.net/commons/File:M80_2023_allmode.png"
+  },
+  "teams/man-city-esports": {
+   "file": "Logo on the Manchester City Esports page",
+   "page": "https://liquipedia.net/rocketleague/Manchester_City_Esports"
+  },
+  "teams/mibr": {
+   "file": "MIBR 2018 darkmode.png",
+   "page": "https://liquipedia.net/commons/File:MIBR_2018_darkmode.png"
+  },
+  "teams/next2nu-esports": {
+   "file": "Next2Nu Esports 2026 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Next2Nu_Esports_2026_full_darkmode.png"
+  },
+  "teams/ninjas-in-pyjamas": {
+   "file": "Ninjas in Pyjamas 2021 full allmode.png",
+   "page": "https://liquipedia.net/commons/File:Ninjas_in_Pyjamas_2021_full_allmode.png"
+  },
+  "teams/not": {
+   "file": "Logo on the NOT page",
+   "page": "https://liquipedia.net/rocketleague/NOT"
+  },
+  "teams/novo-esports": {
+   "file": "NOVO Esports 2024 full allmode.png",
+   "page": "https://liquipedia.net/commons/File:NOVO_Esports_2024_full_allmode.png"
+  },
+  "teams/nrg": {
+   "file": "NRG 2024 allmode.png",
+   "page": "https://liquipedia.net/commons/File:NRG_2024_allmode.png"
+  },
+  "teams/pioneers": {
+   "file": "Kansas City Pioneers 2021 darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Kansas_City_Pioneers_2021_darkmode.png"
+  },
+  "teams/pirate-token": {
+   "file": "Logo on the Pirate Token page",
+   "page": "https://liquipedia.net/rocketleague/Pirate_Token"
+  },
+  "teams/pwr": {
+   "file": "PWR full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:PWR_full_darkmode.png"
+  },
+  "teams/shmn8a-mr7": {
+   "file": "Logo on the shmn8a mr7 page",
+   "page": "https://liquipedia.net/rocketleague/shmn8a_mr7"
+  },
+  "teams/shopify-rebellion": {
+   "file": "Shopify Rebellion text 2023 darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Shopify_Rebellion_text_2023_darkmode.png"
+  },
+  "teams/spacestation-gaming": {
+   "file": "Spacestation Gaming 2023 full allmode.png",
+   "page": "https://liquipedia.net/commons/File:Spacestation_Gaming_2023_full_allmode.png"
+  },
+  "teams/synthesis": {
+   "file": "Synthesis allmode.png",
+   "page": "https://liquipedia.net/commons/File:Synthesis_allmode.png"
+  },
+  "teams/team-falcons": {
+   "file": "Team Falcons 2022 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Team_Falcons_2022_full_darkmode.png"
+  },
+  "teams/team-heretics": {
+   "file": "Team Heretics 2022 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Team_Heretics_2022_full_darkmode.png"
+  },
+  "teams/team-vitality": {
+   "file": "Team Vitality 2026 full allmode.png",
+   "page": "https://liquipedia.net/commons/File:Team_Vitality_2026_full_darkmode.png"
+  },
+  "teams/true-neutral": {
+   "file": "True Neutral 2020 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:True_Neutral_2020_full_darkmode.png"
+  },
+  "teams/twisted-minds": {
+   "file": "Twisted Minds 2023 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Twisted_Minds_2023_full_darkmode.png"
+  },
+  "teams/wildcard": {
+   "file": "Wildcard 2024 full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Wildcard_2024_full_darkmode.png"
+  },
+  "teams/wolves-esports": {
+   "file": "Wolves Esports full darkmode.png",
+   "page": "https://liquipedia.net/commons/File:Wolves_Esports_full_darkmode.png"
   }
  }
 }
